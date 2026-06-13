@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: expert-kailash-1ad5d25603-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: expert-kailash-1ad5d25603
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
